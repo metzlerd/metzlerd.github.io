@@ -18,14 +18,14 @@ the machinery behind today's systems originated. I am a member of the
 [SIGIR Academy](https://sigir.org/awards/sigir-academy/) and a Distinguished Member of
 the ACM.
 
-**35,000+ citations** · **h-index 61** · **Two books** · **14 patents** · **3 Test of Time awards**
+**38,000+ citations** · **h-index 62** · **Two books** · **15 patents** · **3 Test of Time awards**
 {: .notice--info}
 
 ## Selected work
 
 **Large language models.** Co-author of
 [Emergent Abilities of Large Language Models](https://arxiv.org/abs/2206.07682)
-(7,300+ citations), the [UL2](https://arxiv.org/abs/2205.05131),
+(nearly 8,000 citations), the [UL2](https://arxiv.org/abs/2205.05131),
 [ExT5](https://arxiv.org/abs/2111.10952), and [Charformer](https://arxiv.org/abs/2106.12672)
 models, the [Long Range Arena](https://arxiv.org/abs/2011.04006) benchmark,
 and [Efficient Transformers: A Survey](https://arxiv.org/abs/2009.06732).
